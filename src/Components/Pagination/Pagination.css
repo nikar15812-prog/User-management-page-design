@@ -1,0 +1,27 @@
+.pagination{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-top:25px;
+    flex-wrap:wrap;
+    gap:15px;
+}
+
+.pages{
+    display:flex;
+    gap:10px;
+}
+
+.pagination button,
+.pagination select{
+    padding:10px 18px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    background:#e5e7eb;
+}
+
+.active-page{
+    background:#2563eb !important;
+    color:white;
+}
